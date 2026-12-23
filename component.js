@@ -37,7 +37,7 @@ const footerHTML = `
   <div class="container">
     <div class="row g-5">
       <div class="col-lg-4">
-        <img src="assets/logo.webp" width="520" height="340" alt="Otis, has you covered." style="height:64px;width:auto" class="mb-3">
+        <img src="assets/logo.webp" width="520" height="340" alt="Otis, has you covered." style="height:84px;width:auto" class="mb-3">
         <p class="mb-0" style="max-width:26rem">Earned wage access and everyday financial wellness.</p>
       </div>
       <div class="col-6 col-lg-2 offset-lg-1">
@@ -59,8 +59,7 @@ const footerHTML = `
 </p>
     </div>
     <div class="ft-bar d-flex flex-column flex-md-row justify-content-between gap-2">
-      <span>&#169; <span id="yr">2026</span> Otis. All rights reserved.</span>
-      <span>Otis is not a bank.</span>
+      <span class="text-center">&#169; <span id="yr">2026</span> Otis Financial Technologies, LLC.</span>
     </div>
   </div>
 </footer>
