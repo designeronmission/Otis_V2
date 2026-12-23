@@ -54,9 +54,10 @@ const footerHTML = `
       </div>
     </div>
     <div class="ft-disclosure mt-5 pt-4" style="border-top:1px solid rgba(150,185,255,.14)">
-      <p>Otis is a financial technology platform, not a bank. Earned wage access is subject to verified accrued wages, eligibility, terms and geographic availability. Illustrations use sample data. Savings goals track progress;</p>
-      <p>Otis does not hold deposits through this feature. Marketplace offers are provided by independent third parties and may carry separate fees; Otis may receive compensation. This is a private design prototype and does not constitute a live offer or approved legal disclosure.
-</p>
+      <p>Otis Financial Technologies LLC offers earned wage access, financial wellness tools, and Marketplace services.</p>
+      <p>Financial insights and budgeting tools are based on available account data and are intended for informational purposes only, not as financial, investment, tax, or legal advice.</p>
+      <p>Earned wage advances are subject to eligibility, income verification, available limits, and geographic availability. Approval and funding are not guaranteed. Applicable fees and repayment terms are disclosed before confirmation.</p>
+      <p>Third-party products and services are subject to their respective terms, eligibility requirements, and fees. Otis Financial Technologies LLC may receive compensation from certain Marketplace offerings.</p>
     </div>
     <div class="ft-bar d-flex flex-column flex-md-row justify-content-between gap-2">
       <span class="text-center">&#169; <span id="yr">2026</span> Otis Financial Technologies, LLC.</span>

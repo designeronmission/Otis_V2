@@ -3184,7 +3184,7 @@ h6 {
 /* ----- layout polish ----- */
 /* the hero used to keep room for the facts card that is now commented out */
 .hero {
-padding: calc(var(--nav-h) + clamp(1px, 1vw, 14px)) 0 clamp(40px, 5vw, 72px);
+  padding: calc(var(--nav-h) + clamp(1px, 1vw, 14px)) 0 clamp(40px, 5vw, 72px);
 
 }
 
@@ -3228,14 +3228,97 @@ header[id] {
     height: auto;
   }
 }
-/* nine-step advance path */
-.adv-live .adv-nd{flex:1;width:auto}
-@media(max-width:480px){.adv-live{padding:1rem}.adv-live .adv-nd{font-size:.55rem}.adv-live .adv-nd span{width:22px;height:22px;font-size:.6rem}.adv-live .adv-path::before{top:11px}.adv-live .adv-bars{gap:.25rem}}
 
 /* nine-step advance path */
-.adv-live .adv-nd{flex:1;width:auto}
-@media(max-width:480px){.adv-live{padding:1rem}.adv-live .adv-nd{font-size:.55rem}.adv-live .adv-nd span{width:22px;height:22px;font-size:.6rem}.adv-live .adv-path::before{top:11px}.adv-live .adv-bars{gap:.25rem}}
+.adv-live .adv-nd {
+  flex: 1;
+  width: auto
+}
+
+@media(max-width:480px) {
+  .adv-live {
+    padding: 1rem
+  }
+
+  .adv-live .adv-nd {
+    font-size: .55rem
+  }
+
+  .adv-live .adv-nd span {
+    width: 22px;
+    height: 22px;
+    font-size: .6rem
+  }
+
+  .adv-live .adv-path::before {
+    top: 11px
+  }
+
+  .adv-live .adv-bars {
+    gap: .25rem
+  }
+}
+
+/* nine-step advance path */
+.adv-live .adv-nd {
+  flex: 1;
+  width: auto
+}
+
+@media(max-width:480px) {
+  .adv-live {
+    padding: 1rem
+  }
+
+  .adv-live .adv-nd {
+    font-size: .55rem
+  }
+
+  .adv-live .adv-nd span {
+    width: 22px;
+    height: 22px;
+    font-size: .6rem
+  }
+
+  .adv-live .adv-path::before {
+    top: 11px
+  }
+
+  .adv-live .adv-bars {
+    gap: .25rem
+  }
+}
 
 /* our story toggle */
-.story-btn .less,.story-btn:not(.collapsed) .more{display:none}
-.story-btn:not(.collapsed) .less{display:inline}
+.story-btn .less,
+.story-btn:not(.collapsed) .more {
+  display: none
+}
+
+.story-btn:not(.collapsed) .less {
+  display: inline
+}
+
+
+
+.speed-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.speed-fee {
+  border-top: 1px solid #e3ebf7;
+  padding-top: 1.1rem;
+}
+
+.speed-fee b {
+  display: block;
+  font-size: 25px;
+  color: #021f52;
+}
+
+.speed-fee span {
+  color: #5b6b8c;
+}
