@@ -1,10 +1,22 @@
 const headerHTML = `
+<style>
+  /* desktop: menu sits in the exact centre of the bar */
+  @media (min-width: 992px) {
+    #mainNav > .container { position: relative; }
+    #mainNav .navbar-collapse { position: static; justify-content: flex-end; }
+    #mainNav .navbar-nav { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
+  }
+  @media (min-width: 992px) and (max-width: 1199.98px) {
+    #mainNav .navbar-brand img { height: 48px; width: auto; }
+    #mainNav .nav-link { padding-left: .4rem; padding-right: .4rem; font-size: .88rem; }
+  }
+</style>
 <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav" data-bs-theme="dark" aria-label="Main">
   <div class="container">
     <a class="navbar-brand me-lg-4" href="#home" aria-label="Otis, has you covered. Home"><img src="assets/logo.webp" alt="Otis, has you covered." width="520" height="340"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPanel" aria-controls="navPanel" aria-expanded="false" aria-label="Toggle menu"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="navPanel">
-      <ul class="navbar-nav ms-lg-auto gap-lg-1">
+      <ul class="navbar-nav gap-lg-1">
         <li class="nav-item"><a class="nav-link" href="./index.html#how">How it works</a></li>
         <li class="nav-item"><a class="nav-link" href="./index.html#features">Features</a></li>
         <li class="nav-item"><a class="nav-link" href="./index.html#pricing">Pricing</a></li>
