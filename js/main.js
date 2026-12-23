@@ -42,8 +42,7 @@
   if (navLinks.length) {
     var linkFor = {};
     navLinks.forEach(function (a) { linkFor[a.getAttribute('href').slice(1)] = a; });
-    var spyMap = [['about', 'how'], ['how', 'how'], ['features', 'features'], ['score', 'features'], ['plan', 'features'],
-                  ['perks', 'features'], ['why', 'why'], ['faq', 'faq'], ['pricing', 'pricing'], ['get', null]];
+    var spyMap = [['why', null], ['how', 'how'], ['features', 'features'], ['payday', 'features'], ['pricing', 'pricing'], ['clarity', 'pricing'], ['about', 'about'], ['faq', 'faq'], ['get', null]];
     var spySecs = spyMap.map(function (m) { return { el: document.getElementById(m[0]), key: m[1] }; })
       .filter(function (s) { return s.el; })
       .sort(function (a, b) { return a.el.compareDocumentPosition(b.el) & 4 ? -1 : 1; });
@@ -80,11 +79,16 @@
     spy();
   }
 
-  /* FAQ: start each category at the top of its scroll panel */
+  /* FAQ: after picking another category, if the top of its answers has scrolled out of view,
+     bring it back just under the navbar (and under the pinned category bar on phones) */
   var faqScroll = document.getElementById('faqScroll');
   var faqTabs = document.getElementById('faqTabs');
   if (faqScroll && faqTabs) {
-    faqTabs.addEventListener('shown.bs.tab', function () { faqScroll.scrollTop = 0; });
+    faqTabs.addEventListener('shown.bs.tab', function () {
+      var bar = window.innerWidth < 992 ? faqTabs.closest('.faq-col').offsetHeight : 0;
+      var top = faqScroll.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 0) - bar - 16;
+      if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
+    });
   }
 
   var panel = document.getElementById('navPanel');
