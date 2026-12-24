@@ -3322,3 +3322,121 @@ header[id] {
 .speed-fee span {
   color: #5b6b8c;
 }
+
+/* ==========================================================================
+   v2.1 content update: preview tag, fee links, partner extras, lifestyle photo
+   ========================================================================== */
+.preview-tag {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: .3rem .85rem;
+  border: 1px solid rgba(150, 185, 255, .35);
+  border-radius: 999px;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: #B7C6E4
+}
+
+.fee-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px
+}
+
+.fee-link:hover {
+  color: var(--orange)
+}
+
+.extras {
+  padding: 1rem 1.15rem;
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  background: var(--mist);
+  color: var(--grey);
+  font-size: var(--fs-sm)
+}
+
+.extras b {
+  display: block;
+  margin-bottom: .25rem;
+  color: var(--navy)
+}
+
+.life-photo {
+  position: relative;
+  min-height: 280px;
+  aspect-ratio: 21/9;
+  overflow: hidden;
+  border-radius: 32px;
+  background: linear-gradient(160deg, var(--navy-2), var(--ink))
+}
+
+.life-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 160%;
+  object-fit: cover
+}
+
+.life-photo figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3rem 1.75rem 1.5rem;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(2, 21, 54, .85))
+}
+
+.life-photo figcaption b {
+  display: block;
+  font-family: var(--font-head);
+  font-size: var(--fs-h5)
+}
+
+/* ---------- Pop-ups: pricing & fees, state availability ---------- */
+.otis-modal .modal-content {
+  border: 0;
+  border-radius: 24px
+}
+
+.otis-modal .modal-header {
+  padding: 1.5rem 1.5rem .5rem;
+  border: 0
+}
+
+.otis-modal .modal-body {
+  padding: .75rem 1.5rem 1.5rem
+}
+
+.fee-table {
+  --bs-table-color: var(--navy);
+  font-size: var(--fs-sm)
+}
+
+.state-note {
+  padding: .9rem 1rem;
+  border-radius: 12px;
+  background: var(--mist);
+  color: var(--navy)
+}
+
+.state-picker .dropdown-item.active {
+  background: var(--navy);
+  color: #fff
+}
+
+/* ---------- Pricing: mockup higher, delivery speed under it ---------- */
+#pricing .pr-mock {
+  max-width: 640px
+}
+
+.pr-speed .speed-card {
+  gap: 1rem
+}
